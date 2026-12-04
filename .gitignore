@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Xcode user state and build output
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+DerivedData/
+build/
+*.xcresult
+*.ipa
+*.dSYM.zip
+
+# Swift Package Manager (Package.resolved is intentionally committed when present)
+.build/
+.swiftpm/
+
+# Brief and assessment documents (may contain personal/company information)
+Senior_iOS_Engineer_Take-Home_Exercise.pdf
+TP_ENG_iOS_Developer_FINAL.docx
+*.pdf
+*.docx
+
+# Local secrets and environment
+.env
+.env.*
+*.secrets

@@ -1,0 +1,35 @@
+{
+  "configurations" : [
+    {
+      "id" : "6A6D1C1E-5A4A-4B5E-9F8D-3B9D2E8A1C01",
+      "name" : "Default",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:RequestHelpScreen.xcodeproj",
+      "identifier" : "370878F730BF6E6E002A24B0",
+      "name" : "RequestHelpScreen"
+    }
+  },
+  "testTargets" : [
+    {
+      "target" : {
+        "containerPath" : "container:RequestHelpScreen.xcodeproj",
+        "identifier" : "3708790430BF6E70002A24B0",
+        "name" : "RequestHelpScreenTests"
+      }
+    },
+    {
+      "target" : {
+        "containerPath" : "container:RequestHelpScreen.xcodeproj",
+        "identifier" : "3708790E30BF6E70002A24B0",
+        "name" : "RequestHelpScreenUITests"
+      }
+    }
+  ],
+  "version" : 1
+}
